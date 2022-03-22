@@ -1,0 +1,15 @@
+``` javascript 
+<ion-item>
+    <ion-label>Provincia</ion-label>
+    <ion-select id="selectProv" placeholder="Selecciona una provincia" cancel-text="Cancelar" ok-text="Aceptar">
+       <ion-select-option value="236403,4143685">Sevilla</ion-select-option>
+       <ion-select-option value="212861,4047064">Cádiz</ion-select-option>
+       <ion-select-option value="150572,4132895">Huelva</ion-select-option>
+       <ion-select-option value="343815,4196655">Córdoba</ion-select-option>
+       <ion-select-option value="370300,4065211">Málaga</ion-select-option>
+       <ion-select-option value="447303,4115729">Granada</ion-select-option>
+       <ion-select-option value="431608,4182922">Jaén</ion-select-option>
+       <ion-select-option value="551281,4079925">Almería</ion-select-option>
+    </ion-select>
+  </ion-item>
+```  
