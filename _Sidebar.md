@@ -1,7 +1,7 @@
 [**Inicio**](https://github.com/sigcorporativo-ja/app-mapea-templates/wiki)   
 [Menú](https://github.com/sigcorporativo-ja/app-mapea-templates/wiki/Men%C3%BA)  
 &nbsp;&nbsp;&nbsp;[&#8226; Home](https://github.com/sigcorporativo-ja/app-mapea-templates/wiki/Pantalla-Principal)  
-&nbsp;&nbsp;&nbsp;[&#8226; Map](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic)  
+&nbsp;&nbsp;&nbsp;[&#8226; Map](https://github.com/sigcorporativo-ja/app-mapea-templates/wiki/Map)  
 &nbsp;&nbsp;&nbsp;[&#8226; Category Map](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic)  
 &nbsp;&nbsp;&nbsp;[&#8226; Search Map](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic)  
 &nbsp;&nbsp;&nbsp;[&#8226; About](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic)  
