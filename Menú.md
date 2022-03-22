@@ -1,4 +1,4 @@
-En primer lugar tenemos un menú básico que por defecto se despliega de izquierda a derecha. 
+En primer lugar tenemos un menú básico que por defecto se despliega de izquierda a derecha. Se muestran los elementos home, map, category map, search map, about y tabs map.
 
 ``` javascript 
 <ion-menu side="start" menu-id="main-menu">
