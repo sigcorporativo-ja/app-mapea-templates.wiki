@@ -1,2 +1,18 @@
 ``` javascript   
+<ion-fab horizontal="start" vertical="bottom" slot="fixed">
+  <ion-fab-button color="dark">
+    <ion-icon name="caret-up"></ion-icon>
+  </ion-fab-button>
+  <ion-fab-list side="top">
+    <ion-fab-button color="dark" id="bar">
+      <ion-icon name="cafe"></ion-icon>
+    </ion-fab-button>
+    <ion-fab-button color="dark" id="shop">
+      <ion-icon name="basket"></ion-icon>
+    </ion-fab-button>
+    <ion-fab-button color="dark" id="bus">
+      <ion-icon name="bus"></ion-icon>
+    </ion-fab-button>
+  </ion-fab-list>
+</ion-fab>
 ```
