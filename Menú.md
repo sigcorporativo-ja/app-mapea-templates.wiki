@@ -1,5 +1,6 @@
 En primer lugar tenemos un menú básico que por defecto se despliega de izquierda a derecha. Se muestran los elementos home, map, category map, search map, about y tabs map.
 
+En el index.html principal
 ``` javascript 
 <ion-menu side="start" menu-id="main-menu">
     <ion-header>
@@ -39,3 +40,37 @@ En primer lugar tenemos un menú básico que por defecto se despliega de izquier
     </ion-content>
 </ion-menu>
 ```  
+
+Para introducir un nuevo elemento al menú hay que incorporar el siguiente elemento:
+``` javascript 
+<ion-item href="ruta html">
+  <ion-icon name="nombre del icono que aparecerá en el menú" slot="start"></ion-icon>
+  <ion-label>nombre que aparecerá en el menú</ion-label>
+</ion-item>
+``` 
+
+En el mismo archivo se crea la nueva ruta.
+``` javascript 
+<ion-router use-hash="true" main>
+   <ion-route url="/" component="view-home"></ion-route>
+   <ion-route url="/map" component="view-map"></ion-route>
+   <ion-route url="/category-map" component="category-map"></ion-route>
+   <ion-route url="/search-map" component="search-map"></ion-route>
+   <ion-route url="/about" component="view-about"></ion-route>
+   <ion-route component="view-tabs">
+     <ion-route url="/tabs/tab-map" component="tab-map"></ion-route>
+     <ion-route url="/tabs/tab-information" component="tab-information"></ion-route>
+   </ion-route>
+</ion-router>
+``` 
+``` javascript 
+<ion-route url="nombre de la ruta" component="nombre del componente"></ion-route>
+``` 
+
+El constructor de la nueva pantalla será el nombre del "nombre del componente" que se importará en el index.js principal.
+``` javascript 
+import componente from 'ruta'
+``` 
+Por último se registra el elemento (ruta y componente)
+``` javascript 
+window.customElements.define('ruta', componente)
