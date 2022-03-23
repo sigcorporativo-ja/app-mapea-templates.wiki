@@ -18,3 +18,17 @@ La pantalla principal (home) consta de un componente card. El primer card muestr
     description="Reprehenderit consectetur <b>esse consectetur proident id</b> culpa mollit laborum eiusmod in magna excepteur nulla.">
 </mapea-card>
 ``` 
+
+Para introducir un nuevo elemento al menú hay que incorporar el siguiente código:
+``` javascript 
+<ion-card>
+    <ion-card-header>
+      <ion-card-subtitle>Subtítulo</ion-card-subtitle>
+      <ion-card-title>Título</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      Descripción
+    </ion-card-content>
+</ion-card>
+``` 
