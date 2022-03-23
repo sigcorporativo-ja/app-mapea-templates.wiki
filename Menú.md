@@ -41,7 +41,7 @@ En el index.html principal
 </ion-menu>
 ```  
 
-Para introducir un nuevo elemento al menú hay que incorporar el siguiente elemento:
+Para introducir un nuevo elemento al menú hay que incorporar el siguiente código:
 ``` javascript 
 <ion-item href="ruta html">
   <ion-icon name="nombre del icono que aparecerá en el menú" slot="start"></ion-icon>
