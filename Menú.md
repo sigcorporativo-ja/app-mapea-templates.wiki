@@ -78,4 +78,17 @@ import componente from 'ruta'
 ``` 
 Por último se registra el elemento (ruta y componente)
 ``` javascript 
+window.customElements.define('mapea-card', MapeaCard)
+window.customElements.define('view-home', ViewHome)
+window.customElements.define('view-about', ViewAbout)
+window.customElements.define('view-map', ViewMap)
+window.customElements.define('category-map', CategoryMap)
+window.customElements.define('search-map', SearchMap)
+window.customElements.define('view-tabs', ViewTabs)
+window.customElements.define('tab-map', ViewTabsMap)
+window.customElements.define('tab-information', ViewTabsInfo)
+window.customElements.define('view-acordeon', ViewAcordeon)
+``` 
+``` javascript 
 window.customElements.define('ruta', componente)
+``` 
