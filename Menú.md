@@ -1,4 +1,4 @@
-En primer lugar tenemos un menú básico que por defecto se despliega de izquierda a derecha. Se muestran los elementos home, map, category map, search map, about y tabs map.
+En primer lugar tenemos un menú básico que por defecto se despliega de izquierda a derecha. Se muestran los elementos home, map, category map, search map, about, tabs map y acordeon.
 
 En el index.html principal
 ``` javascript 
@@ -35,6 +35,10 @@ En el index.html principal
               <ion-icon name="ellipsis-horizontal-outline" slot="start"></ion-icon>
               <ion-label>Tabs Map</ion-label>
             </ion-item>
+            <ion-item href="acordeon">
+              <ion-icon name="logo-buffer" slot="start"></ion-icon>
+              <ion-label>Acordeon</ion-label>
+            </ion-item>
         </ion-menu-toggle>
       </ion-list>
     </ion-content>
@@ -61,6 +65,7 @@ En el mismo archivo se crea la nueva ruta.
      <ion-route url="/tabs/tab-map" component="tab-map"></ion-route>
      <ion-route url="/tabs/tab-information" component="tab-information"></ion-route>
    </ion-route>
+   <ion-route url="/acordeon" component="view-acordeon"></ion-route>
 </ion-router>
 ``` 
 ``` javascript 
