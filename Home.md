@@ -1,1 +1,1 @@
-Plantillas web y móvil para incorporar Mapea. Las plantillas están realizadas para que cualquiera que coja el código lo pueda adaptar a sus necesidades teniendo ya una buena base y pudiendo incorporar el frontend framework que desee (Angular, React, Vue, etc).
+Plantillas web y móvil para incorporar Mapea. Las plantillas están realizadas para que cualquiera lo pueda adaptar a sus necesidades teniendo ya una buena base y pudiendo incorporar el frontend framework que desee (Angular, React, Vue, etc).
