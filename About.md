@@ -1,3 +1,6 @@
+Es un contenedor con una imagen y un texto. Este se puede deslizar de izquierda a derecha y aparecerá otro contenedor con otra imagen y texto. Se puede retroceder deslizando de nuevo en sentido contrario.
+
+En el html del about
 ``` javascript   
 <ion-slides>
   <ion-slide>
