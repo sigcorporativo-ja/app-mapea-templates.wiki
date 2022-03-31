@@ -19,3 +19,8 @@ En el html del about
   </ion-slide>
 </ion-slides>
 ```
+
+En el connectedCallback se llama al html.
+``` javascript   
+this.innerHTML = html
+```
