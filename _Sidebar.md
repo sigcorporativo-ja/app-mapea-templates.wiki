@@ -6,3 +6,4 @@
 &nbsp;&nbsp;&nbsp;[&#8226; Search Map](https://github.com/sigcorporativo-ja/app-mapea-templates/wiki/Search-Map)  
 &nbsp;&nbsp;&nbsp;[&#8226; About](https://github.com/sigcorporativo-ja/app-mapea-templates/wiki/About)  
 &nbsp;&nbsp;&nbsp;[&#8226; Tabs Map](https://github.com/sigcorporativo-ja/app-mapea-templates/wiki/Tabs-Map)  
+&nbsp;&nbsp;&nbsp;[&#8226; Acordeón](https://github.com/sigcorporativo-ja/app-mapea-templates/wiki/Acordeon)  
