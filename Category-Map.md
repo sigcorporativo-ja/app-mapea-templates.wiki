@@ -1,6 +1,6 @@
 Muestra un mapa de Mapea con un botón que al presionarlo aparecen los 3 iconos que hay en el mapa (transporte, cafetería y tienda). Al seleccionar o deseleccionar en el desplegable cualquier icono, hace que aparezcan o desaparezcan los iconos seleccionados en el mapa.
 
-En el category-map.html 
+En el html del category-map 
 ``` javascript  
  <ion-fab horizontal="start" vertical="bottom" slot="fixed">
     <ion-fab-button color="dark">
