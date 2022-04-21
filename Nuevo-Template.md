@@ -34,7 +34,7 @@ Comenzaremos introduciendo el código del _src/index.html_ en el que introducire
 ``` javascript  
 <ion-route url="/ template " component="view-template"></ion-route>
 ```
-Luego en el ion-menu-toggle se crea un nuevo ítem, en el que se introduce en el href la route donde se encuentra el template, un icono que se mostrará al lado del nombre en el menú lateral y por último el nombre que queramos mostrar que se corresponderá al template creado.
+Luego en el ion-menu-toggle se crea un nuevo ítem, en el que se introduce en el href la ruta donde se encuentra el template, un icono que se mostrará al lado del nombre en el menú lateral y por último el nombre que queramos mostrar que se corresponderá al template creado.
 ``` javascript  
 <ion-item href="template">
   <ion-icon name="nombre_icono" slot="start"></ion-icon>
