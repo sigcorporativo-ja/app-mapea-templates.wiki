@@ -1,6 +1,6 @@
 Para crear un nuevo template hay que crear un nuevo directorio en la carpeta src/routes, con el nombre que se le asignará al template que se quiera crear. A continuación, en el nuevo directorio se crea un index.js y un html con el nombre del template.
  
-En el template.html se incluirá el código de ionic con sus componentes y código html. Los componentes de ionic son los que utilizan las etiquetas <ion>.
+En el template.html se incluirá el código de ionic con sus componentes y código html. Los componentes de ionic son los que utilizan las etiquetas `<ion>`.
  
 En el index.js se incluirá el código javascript con las instrucciones para ejecutar el html del template. Si este template utiliza un mapa, contendrá en el js:
 Una clase view que englovará todo el código que creemos de javascript. Este view es necesario para luego porder mostrarlo en el menú.
