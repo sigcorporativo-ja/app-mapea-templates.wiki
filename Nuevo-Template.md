@@ -3,7 +3,7 @@ Para crear un nuevo template hay que crear un nuevo directorio en la carpeta src
 En el _template.html_ se incluirá el código de ionic con sus componentes y código html. Los componentes de ionic son los que utilizan las etiquetas `<ion>`.
  
 En el _index.js_ se incluirá el código javascript con las instrucciones para ejecutar el html del template. Si este template utiliza un mapa, contendrá en el js:
-Una clase view que englovará todo el código que creemos de javascript. Este view es necesario para luego poder mostrarlo en el menú.
+Una clase view que englobará todo el código que creemos de javascript. Este view es necesario para luego poder mostrarlo en el menú.
 ``` javascript  
 export default class ViewTemplate extends HTMLElement {
   ...
