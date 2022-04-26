@@ -1,4 +1,4 @@
-Para comenzar hay que instalar el visual studio, atom o el entorno de desarrollo que quiera. En mi caso utilizo el visual studio code donde abrimos nuestro proyecto.
+Para comenzar hay que instalar un entorno de desarrollo. Uno de los más usados es el visual studio code donde hay que abrir el proyecto.
 https://code.visualstudio.com/download 
 
 A continuación hay que instalar:
