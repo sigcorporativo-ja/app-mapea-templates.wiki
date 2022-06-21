@@ -1,6 +1,6 @@
 En primer lugar tenemos un menú básico que por defecto se despliega de izquierda a derecha. Se muestran los elementos home, map, category map, search map, about, tabs map y acordeon.
 
-![menu](/Users/teresarodriguezperez/Documents/app-mapea-templates.wiki/images/menu.png)
+![menu](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/app-mapea-templates/images/menu.png)
 
 En el index.html principal
 ``` javascript 
