@@ -1,5 +1,8 @@
 Es un contenedor con una imagen y un texto. Este se puede deslizar de izquierda a derecha y aparecerá otro contenedor con otra imagen y texto. Se puede retroceder deslizando de nuevo en sentido contrario.
 
+![about](/Users/teresarodriguezperez/Documents/app-mapea-templates.wiki/images/about1.png)
+![about](/Users/teresarodriguezperez/Documents/app-mapea-templates.wiki/images/about2.png)
+
 En el html del about
 ``` javascript   
 <ion-slides>

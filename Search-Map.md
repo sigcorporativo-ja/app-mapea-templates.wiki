@@ -1,5 +1,7 @@
 Muestra un mapa con un buscador de puntos singulares, lugares de interés, servicios, edificios de la junta, monumentos, etc. Al buscar un lugar te lleva a ese punto concreto haciendo zoom y mostrando su información.
 
+![search](/Users/teresarodriguezperez/Documents/app-mapea-templates.wiki/images/search-map.png)
+
 En el html del search-map se crea el buscador en el header
 ``` javascript  
 <ion-header>

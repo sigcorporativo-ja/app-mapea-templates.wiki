@@ -1,5 +1,7 @@
 La pantalla principal (home) consta de un componente card. El primer card muestra el componente básico sin datos, el segundo muestra un ejemplo de como quedaría introduciendo un mapa (Mapea), un subtitulo (“Monumento”), un título (“Plaza de toros de la Maestranza”) y una descripción (“Reprehenderit consectetur esse consectetur proident id culpa mollit laborum eiusmod in magna excepteur nulla.”).
 
+![card](/Users/teresarodriguezperez/Documents/app-mapea-templates.wiki/images/home.png)
+
 ``` javascript 
 <ion-card>
     <ion-card-header>
