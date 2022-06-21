@@ -1,6 +1,6 @@
 Muestra un mapa de Mapea con un selector en modo acordeón, es decir que se pliega y despliega al pulsar la flecha. Al presionar en las imágenes del desplegable, cambia la capa WMS, es decir, la capa visible de Mapea. 
 
-![accordion](/Users/teresarodriguezperez/Documents/app-mapea-templates.wiki/images/acordeon.png)
+![accordion](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/app-mapea-templates/images/acordeon.png)
 
 ``` javascript  
 <ion-accordion-group id="contextAccordion">
