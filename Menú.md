@@ -1,5 +1,7 @@
 En primer lugar tenemos un menú básico que por defecto se despliega de izquierda a derecha. Se muestran los elementos home, map, category map, search map, about, tabs map y acordeon.
 
+![menu](/Users/teresarodriguezperez/Documents/app-mapea-templates.wiki/images/menu.png)
+
 En el index.html principal
 ``` javascript 
 <ion-menu side="start" menu-id="main-menu">
