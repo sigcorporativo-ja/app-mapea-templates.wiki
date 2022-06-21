@@ -1,5 +1,7 @@
 En la pantalla de Map se muestra un mapa con un buscador tipo selector. Al pulsar este buscador, se mostrará una pequeña ventana con las provincias que puede seleccionar. Si presiona "Cancelar" no buscará nada y se cerrará esa ventana, si presiona "Aceptar" tras seleccionar alguna provincia, te lleva en el mapa realizando zoom al centro de la provincia seleccionada.
 
+![map](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/app-mapea-templates/images/map.png)
+
 ``` javascript 
 // el id corresponde al id del buscador, el placeholder es un título que aparece antes de seleccionar. El value en este caso son las coordenadas para que al seleccionar "Sevilla" te lleve a esas coordenadas correspondientes al centro de esta provincia
 <ion-select id="selectProv" placeholder="Selecciona una provincia" cancel-text="Cancelar" ok-text="Aceptar">
